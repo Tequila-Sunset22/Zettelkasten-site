@@ -584,6 +584,7 @@
       "geometry", "#7fb4e8", "#2b6cb0"],
     ["conj", "Teoría de Conjuntos", ["sets"], "teoria-de-conjuntos", "#e88fb5", "#b4537a"],
     ["graf", "Teoría de Gráficas", ["graphs"], "teoria-de-graficas", "#9cc79a", "#2f6b4a"],
+    ["estad", "Estadística", ["statistics", "bayesian"], "statistics", "#f0a07a", "#a0522d"],
   ]
   const byTag = new Map(), byFolder = new Map()
   for (const s of SUBJECTS) {

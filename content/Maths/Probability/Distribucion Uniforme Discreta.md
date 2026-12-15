@@ -1,5 +1,5 @@
 ---
-modified: 2026-11-18T16:57:55Z
+modified: 2026-12-10T19:36:33Z
 title: "Distribución Uniforme Discreta"
 publish: true
 type: zettel
@@ -12,6 +12,11 @@ cssclasses:
  - romana
 ---
 Es el modelo de "todos los resultados son igual de probables" con un número finito de ellos: un dado justo, una carta al azar, un número de lotería. Es la [[Medida de Probabilidad Clasica|medida clásica]] vista como v.a.<sup><a href="#user-content-fn-inline-1" id="user-content-fnref-inline-1" data-footnote-ref class="internal">1</a></sup>
+
+> [!tip|idea]+ **Idea Intuitiva.**
+>
+> Todas las barras miden lo mismo: ningún valor es preferido. Con un dado cada cara tiene proba. $\frac{1}{6}$ y $\operatorname{E}(X) = \frac{7}{2}$ queda justo a la mitad, aunque $X$ nunca vale $3.5$.
+> ![[masa-uniforme-discreta.svg|center|600]]
 
 > [!theorem] **Definición.** ($\operatorname{Unif}\{ x_{1}, \dots, x_{n} \}$)
 >

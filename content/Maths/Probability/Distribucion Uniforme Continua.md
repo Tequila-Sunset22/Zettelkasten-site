@@ -1,5 +1,5 @@
 ---
-modified: 2026-11-18T16:58:57Z
+modified: 2026-12-10T19:36:33Z
 title: "Distribución Uniforme Continua"
 publish: true
 type: zettel
@@ -29,7 +29,7 @@ Es el modelo de "un punto al azar en un intervalo": ninguna zona de $(a,b)$ es p
 >
 > Como $X$ es continua, usar $P(X<x)$ o $P(X\leq x)$ da lo mismo (ver [[Funcion de Densidad de Probabilidad]]).
 
-![[Pasted image 20261028091746.png|center|300]]
+![[densidad-uniforme-continua.svg|center|550]]
 
 Sea $X \sim \operatorname{Unif} (a,b)$. Veamos sus resultados básicos; primero, su función de distribución. Para $a \leq x \leq b$,
 $$
@@ -40,7 +40,7 @@ F_{X} (x) &= P(X \leq x)\\[0.5em]
 \end{align}
 $$
 
-![[Pasted image 20261028092818.png|center|250]]
+![[distribucion-uniforme-continua.svg|center|550]]
 
 > [!theorem] **Teorema.** (Propiedades)
 >

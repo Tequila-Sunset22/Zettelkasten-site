@@ -1,5 +1,5 @@
 ---
-modified: 2026-11-18T16:58:57Z
+modified: 2026-12-10T20:06:54Z
 title: "Distribución Exponencial"
 publish: true
 type: zettel
@@ -36,7 +36,7 @@ Es el modelo del tiempo de espera hasta que ocurre un evento que llega "sin avis
 > \end{align}
 > $$
 
-![[Pasted image 20261030092032.png|center|350]]
+![[densidad-exponencial.svg|center|600]]
 
 > [!theorem] **Teorema.** (Propiedades)
 >
@@ -92,6 +92,8 @@ Si una pieza con vida exponencial ya funcionó $s$ horas, la proba. de que dure 
 >
 > La cola desde $s$, recorrida a $0$ y dividida entre $P(X > s)$, es otra vez la densidad $\operatorname{Exp}(\lambda)$.
 > ![[perdida-memoria.svg|center|650]]
+> En movimiento, con $\lambda = 1$ y $s = 1, 2$: la cola se recorre a $0$, se estira por $\frac{1}{P(X > s)} = e^{s}$ y queda exactamente encima de la densidad.
+> <img src="/videos/perdida-memoria.avif" alt="center" width="720" loading="lazy">
 
 > [!theorem] **Proposición.** (Pérdida de memoria)
 >

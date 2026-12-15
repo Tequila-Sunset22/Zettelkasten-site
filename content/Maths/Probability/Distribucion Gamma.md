@@ -1,5 +1,5 @@
 ---
-modified: 2026-11-17T22:20:24Z
+modified: 2026-12-10T20:06:54Z
 title: "Distribución Gamma"
 publish: true
 type: zettel
@@ -35,6 +35,8 @@ Con $\Gamma$ en la mano, normalizar $x^{\alpha-1}e^{-\lambda x}$ para que integr
 >
 > $\alpha$ da la forma: decreciente si $\alpha \leq 1$, con una joroba que se recorre a la derecha si $\alpha > 1$. $\lambda$ es una tasa: solo reescala el eje $x$. En la figura, $\lambda = 1$:
 > ![[densidad-gamma.svg|center|600]]
+> Al crecer $\alpha$ la joroba se recorre y se abre, y se parece cada vez más a la normal con la misma media y varianza, $\operatorname{N}(\alpha, \alpha)$ (punteada): con $\alpha = n$ entero es una suma de $n$ exponenciales indep.
+> <img src="/videos/gamma-alfa.avif" alt="center" width="720" loading="lazy">
 
 > [!theorem] **Definición.** ($\operatorname{Gamma}(\alpha, \lambda)$)
 >

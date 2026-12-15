@@ -1,5 +1,5 @@
 ---
-modified: 2026-11-18T16:58:57Z
+modified: 2026-12-10T19:47:05Z
 title: "Distribución Hipergeométrica"
 publish: true
 type: zettel
@@ -13,9 +13,13 @@ cssclasses:
 ---
 Esta distrib. surge cuando tomamos una muestra **sin reemplazo** de un conjunto de objetos de dos tipos: piezas buenas y defectuosas, bolas de dos colores, los números de una lotería que sí salieron. Es la versión "sin reemplazo" de la [[Distribucion Binomial|binomial]].<sup><a href="#user-content-fn-inline-1" id="user-content-fnref-inline-1" data-footnote-ref class="internal">1</a></sup>
 
-> [!tip|idea]- **Idea Intuitiva.**
+> [!tip|idea]+ **Idea Intuitiva.**
 >
 > Se cuentan las muestras con exactamente $x$ objetos del primer tipo: se escogen $x$ de los $K$ y $n - x$ de los otros $N - K$, entre todas las $\binom{N}{n}$ muestras posibles.
+> En la figura, una caja con $N = 20$ objetos, la mitad de cada tipo, y una muestra de $n = 10$, contra la binomial con la misma proporción. Sin reemplazo la distrib. está más concentrada: cada objeto que sale cambia la caja y hace menos probable repetir su tipo.
+> ![[masa-hipergeometrica.svg|center|600]]
+> Si la caja crece ($N = 20, 30, 50, 100, 400$) con la misma proporción $\frac{K}{N} = \frac{1}{2}$, sacar un objeto casi no la cambia y la hipergeométrica se pega a la binomial.
+> <img src="/videos/hipergeo-binomial.avif" alt="center" width="720" loading="lazy">
 
 Sup. que tenemos $N$ objetos dentro de una caja, de los cuales $K$ son de un primer tipo y $N-K$ de otro. De esta caja tomamos al azar una muestra de tamaño $n$, sin reemplazo y sin importar el orden, así que el espacio muestral tiene cardinalidad $\binom{N}{n}$ y todas las muestras son igual de probables ([[Medida de Probabilidad Clasica]]). Sea $X$ el núm. de objetos de la muestra que son del primer tipo.
 

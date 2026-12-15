@@ -1,5 +1,5 @@
 ---
-modified: 2026-11-18T16:58:57Z
+modified: 2026-12-10T19:36:33Z
 title: "Distribución Binomial Negativa"
 publish: true
 type: zettel
@@ -13,9 +13,11 @@ cssclasses:
 ---
 La [[Distribucion Geometrica|geométrica]] cuenta los fracasos antes del **primer** éxito; la binomial negativa, los fracasos antes del $r$-ésimo. Por ejemplo: cuántos tiros fallamos antes de encestar $3$ veces.<sup><a href="#user-content-fn-inline-1" id="user-content-fnref-inline-1" data-footnote-ref class="internal">1</a></sup>
 
-> [!tip|idea]- **Idea Intuitiva.**
+> [!tip|idea]+ **Idea Intuitiva.**
 >
 > $X = x$ es: en los primeros $r + x - 1$ ensayos hubo $r - 1$ éxitos (en cualquier orden) y el ensayo $r + x$ es éxito. Eso da $\binom{r+x-1}{x}p^{r-1}(1-p)^{x}\cdot p$.
+> En la figura, $p = \frac{1}{2}$: con $r = 1$ es la geométrica; al pedir más éxitos, la masa se recorre a la derecha y se ensancha.
+> ![[masa-binomial-negativa.svg|center|600]]
 
 Sup. que tenemos una sucesión infinita de ensayos indep. Bernoulli, en cada uno de los cuales la proba. de éxito es $p$. Sea $r\geq 1$ núm. entero; definamos $X$ como el número de fracasos antes de obtener el $r$-ésimo éxito. $X$ puede tomar valores $0,1,2,\dots$
 

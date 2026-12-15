@@ -1,5 +1,5 @@
 ---
-modified: 2026-11-18T16:57:55Z
+modified: 2026-12-10T19:50:20Z
 title: "Distribución Binomial"
 publish: true
 type: zettel
@@ -13,9 +13,16 @@ cssclasses:
 ---
 Supongamos que realizamos una serie de $n$ ensayos independientes Bernoulli en donde la probabilidad de éxito de cada ensayo es $p$, y contamos cuántos éxitos hubo. Ese conteo es la binomial: el modelo de cualquier "¿cuántos de $n$ cumplen?" con casos indep. e iguales.<sup><a href="#user-content-fn-inline-1" id="user-content-fnref-inline-1" data-footnote-ref class="internal">1</a></sup>
 
-> [!tip|idea]- **Idea Intuitiva.**
+> [!tip|idea]+ **Idea Intuitiva.**
 >
+> **Es el número de exitos $x$, dado $n$ ensayos y $p$ probabilidad.**
 > Cada sucesión con $x$ éxitos y $n - x$ fracasos tiene proba. $p^{x}(1-p)^{n-x}$, y hay $\binom{n}{x}$ sucesiones así (las posiciones de los éxitos).
+> En la figura, $n = 10$: la joroba está cerca de $np$ y se recorre a la derecha al crecer $p$; con $p = \frac{1}{2}$ es simétrica, y $p = 0.2$ y $p = 0.8$ son reflejo una de la otra.
+> 
+> ![[masa-binomial.svg|center|600]]
+> Al mover $p$ de $0.15$ a $0.85$, la joroba sigue a $\operatorname{E}(X) = np$ (el triángulo rojo).
+> 
+> <img src="/videos/binomial-p.avif" alt="center" width="720" loading="lazy">
 
 Denotemos $E = \text{éxito}$ y $F = \text{fracaso}$; el espacio muestral consiste de $OR_{n}^{2} = 2^{n}$ sucesiones. Definamos $X$ como la v.a. que indica el número de $E$ en cada sucesión, ent. $X$ toma valores $0,1,2,\dots,n$. La probabilidad de obtener $x$ éxitos y $n-x$ fracasos **en un orden fijo** es, por independencia,
 $$
@@ -36,6 +43,7 @@ y las diferentes formas en que los $x$ éxitos pueden distribuirse en los $n$ en
 > [!observation]+ **Observación.**
 >
 > Suma $1$ por el binomio de Newton: $\sum_{x=0}^{n}\binom{n}{x}p^{x}(1-p)^{n-x} = (p + (1-p))^{n} = 1$. De ahí el nombre.
+
 
 > [!example]- **Ejemplo 1.**
 >

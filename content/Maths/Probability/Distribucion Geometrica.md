@@ -1,5 +1,5 @@
 ---
-modified: 2026-11-18T16:57:55Z
+modified: 2026-12-10T19:36:33Z
 title: "Distribución Geométrica"
 publish: true
 type: zettel
@@ -13,9 +13,11 @@ cssclasses:
 ---
 Repetimos un ensayo Bernoulli hasta el primer éxito: ¿cuántos fracasos hubo antes? Es el modelo de la espera **discreta**: volados hasta el primer sol, intentos hasta el primer acierto.<sup><a href="#user-content-fn-inline-1" id="user-content-fnref-inline-1" data-footnote-ref class="internal">1</a></sup>
 
-> [!tip|idea]- **Idea Intuitiva.**
+> [!tip|idea]+ **Idea Intuitiva.**
 >
 > $X = x$ es "$x$ fracasos seguidos y luego un éxito", que por independencia tiene proba. $(1-p)^{x}p$.
+> Cada barra es $(1-p)$ veces la anterior, así que la masa siempre decrece y la moda es $0$. Con $p$ chico decrece despacio: la espera puede ser larga.
+> ![[masa-geometrica.svg|center|600]]
 
 Sup. que tenemos una sucesión infinita de ensayos indep. Bernoulli, cada uno con proba. de éxito $p$. Para cada una de estas sucesiones definimos la v.a. $X$ como el número de fracasos antes de obtener el primer éxito. Es decir,
 $$

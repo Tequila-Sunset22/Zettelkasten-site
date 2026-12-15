@@ -1,5 +1,5 @@
 ---
-modified: 2026-11-17T22:20:24Z
+modified: 2026-12-10T20:06:54Z
 title: "Distribución Beta"
 publish: true
 type: zettel
@@ -20,6 +20,8 @@ Muchas cantidades aleatorias viven en $(0,1)$: una proporción, un porcentaje, o
 >
 > $a$ empuja la masa hacia $1$ y $b$ hacia $0$. Con $a = b$ es simétrica; con $a, b > 1$ tiene joroba; con $a, b < 1$ tiene forma de U; con $a = b = 1$ es la uniforme.
 > ![[densidad-beta.svg|center|600]]
+> Moviendo $(a, b)$ se ve el paso de una forma a otra: de la uniforme a una joroba que se angosta, luego cargada a la derecha ($a > b$) y a la izquierda ($a < b$), y al final la U con $a = b = \frac{1}{2}$.
+> <img src="/videos/beta-forma.avif" alt="center" width="720" loading="lazy">
 
 > [!theorem] **Definición.** ($\operatorname{Beta}(a, b)$)
 >
@@ -87,7 +89,7 @@ Si $X$ es el tiempo hasta $a$ eventos y $Y$ el tiempo hasta otros $b$ eventos in
 
 > [!Info]- **Nota!** (Dónde más aparece)
 >
-> - **Estadística bayesiana:** si la proba. de éxito $p$ de una moneda se modela como $\operatorname{Beta}(a,b)$ y observamos $k$ éxitos en $n$ lanzamientos, la distribución actualizada de $p$ es $\operatorname{Beta}(a+k, b+n-k)$: los parámetros literalmente cuentan éxitos y fracasos.
+> - **Estadística bayesiana:** si la proba. de éxito $p$ de una moneda se modela como $\operatorname{Beta}(a,b)$ y observamos $k$ éxitos en $n$ lanzamientos, la distribución actualizada de $p$ es $\operatorname{Beta}(a+k, b+n-k)$: los parámetros literalmente cuentan éxitos y fracasos (ver [[Inferencia Bayesiana]]).
 > - **Estadísticos de orden:** si $U_{1}, \dots, U_{n}$ son uniformes indep. en $(0,1)$, el $k$-ésimo más chico es $\operatorname{Beta}(k, n-k+1)$.
 >
 > Ninguna está probada aquí; necesitan distribuciones condicionales y vectores aleatorios.

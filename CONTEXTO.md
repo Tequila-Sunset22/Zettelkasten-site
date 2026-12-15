@@ -1,7 +1,7 @@
 # Contexto del proyecto: zettelkasten-site
 
 Resumen de cómo se armó el sitio y de todo lo decidido. Sirve para seguir en otra computadora, o para pasárselo a Claude al empezar una sesión nueva: *"lee CONTEXTO.md y PUBLISHING.md"*.
-Última actualización: 2026-11-05.
+Última actualización: 2026-12-15.
 
 ---
 
@@ -132,6 +132,7 @@ git config --global user.email "emmanuelcruz22@ciencias.unam.mx"
   - **Sin menú izquierdo en el index** (escritorio y celular): un CSS al final de `custom.scss` oculta todo el menú menos la caja de búsqueda, que debe seguir en el DOM para que `ctrl + k` y el botón del index abran la búsqueda. Fuerza `opacity: 1`, porque el modo zen desvanece los menús y escondía también la búsqueda. La rejilla conserva las dos columnas de 350px, así que el texto sigue centrado. No hay botones visibles: **el escudo es el interruptor de tema** (`<button class="escudo theme-toggle">`; `site.js` §8 pulsa el botón `.darkmode` oculto, así se conserva el fundido de §2).
   - `content.md`: lista automática de materias, sus MOC y el número de notas (`.moc-list`, armada en `site.js` §8c desde `contentIndex.json` con las mismas materias que §5).
   - `user_manual.md` (manual con humor) y `cool_resources.md`.
+  - **Estadística** (`Maths/Statistics/`, MOCs `Estadistica` y `Estadistica Bayesiana`) se agregó a `SUBJECTS` el 2026-12-15 (tags `statistics`, `bayesian`; colores `#f0a07a` oscuro / `#a0522d` claro). Una carpeta nueva de materia **no** aparece en el Índice ni toma color en el grafo hasta agregarla ahí.
   - "Estructura de Datos" aparece sin enlace en el index: todavía no hay notas de computación. Cuando las haya, agregar la materia a `SUBJECTS` en `site.js` §5 (carpeta, tags y colores).
 - **Ruta tipo terminal** en todas las páginas: breadcrumbs con `rootName: "~"` y `spacerSymbol: "/"`, en `--codeFont` pequeña (`~/Maths/Calculus/Antiderivada`); en el index se ve `~/`. Va en la esquina superior izquierda de la página, como en aarnphm (`position: absolute` sobre `.page`): en escritorio en todas las páginas y en el celular solo en el index, porque en las notas ahí está la barra del menú ☰. Muestra los nombres reales de las carpetas.
 - **Metadatos y pie:** solo la fecha (`content-meta` con `showReadingTime: false`). El plugin `footer` está desactivado (ya no dice "Creado con Quartz"); el índice termina con su colofón.

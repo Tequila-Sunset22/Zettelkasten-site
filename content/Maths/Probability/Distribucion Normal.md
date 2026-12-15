@@ -1,5 +1,5 @@
 ---
-modified: 2026-11-18T22:50:45Z
+modified: 2026-12-10T20:06:54Z
 title: "Distribución Normal"
 publish: true
 type: zettel
@@ -44,6 +44,11 @@ Es, probablemente, la distribución más importante de todas. La campana aparece
 > - R y Python usan la **desviación estándar**: `dnorm(x, μ, σ)`, `scipy.stats.norm(loc = μ, scale = σ)`. Es el error más común al pasar de la notación a la computadora.
 
 El cambio de variable de esa prueba es el resultado más útil de la nota: **toda** normal es una normal estándar recorrida y reescalada.
+
+> [!tip|idea]+ **Idea Intuitiva.**
+>
+> Con el Ejemplo 2, $X \sim \operatorname{N}(5, 10)$: la campana se recorre a $0$ y se encoge hasta la estándar, y los límites $0$ y $5$ se van a $\frac{0 - 5}{\sqrt{ 10 }} \approx -1.58$ y $0$. El área sombreada no cambia: $P(0 < X < 5) = P(-1.58 < Z < 0)$.
+> <img src="/videos/normal-estandarizacion.avif" alt="center" width="720" loading="lazy">
 
 > [!theorem] **Proposición.** (Estandarización)
 >

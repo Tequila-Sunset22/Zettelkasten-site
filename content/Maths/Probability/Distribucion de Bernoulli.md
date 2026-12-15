@@ -1,5 +1,5 @@
 ---
-modified: 2026-11-18T16:57:55Z
+modified: 2026-12-10T19:36:33Z
 title: "Distribución de Bernoulli"
 publish: true
 type: zettel
@@ -13,9 +13,11 @@ cssclasses:
 ---
 Un **ensayo Bernoulli** es aquel experimento aleatorio con únicamente dos posibles resultados: *éxito* o *fracaso*. Es el ladrillo con el que se construyen la [[Distribucion Binomial|binomial]], la [[Distribucion Geometrica|geométrica]] y la [[Distribucion Binomial Negativa|binomial negativa]].<sup><a href="#user-content-fn-inline-1" id="user-content-fnref-inline-1" data-footnote-ref class="internal">1</a></sup>
 
-> [!tip|idea]- **Idea Intuitiva.**
+> [!tip|idea]+ **Idea Intuitiva.**
 >
 > Cualquier pregunta de sí o no sobre un experimento es una Bernoulli: $X = \mathbb{1}_{A}$ (ver [[Variable Aleatoria]]), con $p = P(A)$.
+> Su función de masa son solo dos barras: $1-p$ en $0$ y $p$ en $1$. En la figura, $p = 0.3$, $0.5$ y $0.8$.
+> ![[masa-bernoulli.svg|center|500]]
 
 Se define la v.a.
 $$

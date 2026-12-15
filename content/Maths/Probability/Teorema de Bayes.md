@@ -1,5 +1,5 @@
 ---
-modified: 2026-11-18T22:40:48Z
+modified: 2026-12-10T16:45:50Z
 title: "Teorema de Bayes"
 publish: true
 type: zettel
@@ -34,7 +34,7 @@ La [[Probablidad Total|probabilidad total]] va de las causas al efecto: si sé q
 
 > [!observation]+ **Observación.**
 >
-> A $P[B_{i}]$ se le llama probabilidad **a priori** (lo que creíamos antes de ver $A$) y a $P[B_{i} \mid A]$ probabilidad **a posteriori** (lo que creemos después). El denominador es el mismo para todos los $i$: solo normaliza para que las posteriores sumen $1$.
+> A $P[B_{i}]$ se le llama probabilidad **a priori** (lo que creíamos antes de ver $A$) y a $P[B_{i} \mid A]$ probabilidad **a posteriori** (lo que creemos después). El denominador es el mismo para todos los $i$: solo normaliza para que las posteriores sumen $1$. Cuando los $B_{i}$ son los valores posibles de un parámetro desconocido y $A$ son los datos, esto es la [[Inferencia Bayesiana]].
 
 > [!example]- **Ejemplo 1.** (¿Quién dio la clase?)
 >

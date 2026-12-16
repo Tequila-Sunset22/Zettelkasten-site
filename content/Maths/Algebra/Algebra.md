@@ -1,5 +1,5 @@
 ---
-modified: 2026-11-17T15:36:31Z
+modified: 2026-12-16T19:55:12Z
 title: "Algebra"
 publish: true
 type: moc
@@ -63,6 +63,15 @@ La estrucutura de la discusión es la siguiente:
 
 ---
 
+### [[Complejos]]
+- [[Argumento y Forma Polar de un Complejo]]
+- [[Producto y Cociente en Forma Polar]]
+- [[Formula de Moivre]]
+- [[Raices n-esimas de un Complejo]]
+- [[Raices de la Unidad]]
+
+---
+
 ### [[Polinomios]]
 
 
@@ -73,7 +82,6 @@ La estrucutura de la discusión es la siguiente:
 [[Complejos]] $\mathbb{C}$
 
 ---
-##  [[Polinomios]] $P$
 
 
 # Matemáticas Discretas

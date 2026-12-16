@@ -1,5 +1,5 @@
 ---
-modified: 2026-11-13T23:34:20Z
+modified: 2026-12-16T19:59:55Z
 title: "Congruencias"
 publish: true
 type: zettel
@@ -11,6 +11,11 @@ tags:
 cssclasses: 
  - romana
 ---
+> [!tip|idea]+ **Idea Intuitiva.**
+>
+> Enrollamos la recta entera en un reloj de $m$ posiciones: $a \equiv b \pmod{m}$ cuando $a$ y $b$ caen en la misma posición, es decir, cuando difieren en un múltiplo de $m$ (vueltas completas). Con $m = 6$:
+> ![[reloj-congruencias.svg|center|500]]
+
 > [!theorem] **Definición.**
 >
 > Sean $a,b \in \mathbb{Z}$, $m \in \mathbb{Z}^{+}$. Decimos que $a$ es congruente con $b$ módulo $m$ si
@@ -151,7 +156,8 @@ cssclasses:
 > Como $a \equiv b \pmod{m}$, tenemos que $m \mid  a-b$ y así
 > $m \mid  (a+c) - (b+c)$. Por lo tanto $a + c \equiv b+c \pmod{m}$
 > 2. Supongamos que $a \equiv b \pmod{m}$ y $c \equiv d \pmod{m}$.
-> **PD**. $a + c \equiv b +c \pmod{m}$ (por 1.) y $b + c \equiv b + d \pmod{m}$ (por 1. y conmutatividad).
+> **PD**. $a + c \equiv b + d \pmod{m}$
+> Por 1., $a + c \equiv b + c \pmod{m}$ y, por 1. y conmutatividad, $b + c \equiv b + d \pmod{m}$.
 > Por transitividad $a + c \equiv b+ d \pmod{m}$.
 > 3. Sup. $a \equiv b \pmod{m}$.
 > **PD**. $ac \equiv bc \pmod{m}$. Tenemos que $ac - bc = (a-b)c$. Como $a \equiv b \pmod{m}$ sabemos que $a-b =mq$ con $q \in \mathbb{Z}$. Así,
@@ -190,7 +196,7 @@ cssclasses:
 
 > [!proof]- **Proof.**
 >
-> 1. **Verdadero.** Por inducción sobre $n$. Si $n = 1$, es la hipótesis. Sup. que $a^{n} \equiv b^{n} \pmod{m}$ (H.I.). Como $a \equiv b \pmod{m}$, por la prop. 4,
+> 1. **Verdadero.** Por inducción sobre $n$. Si $n = 0$, $a^{0} = 1 = b^{0}$ y $1 \equiv 1 \pmod{m}$. Sup. que $a^{n} \equiv b^{n} \pmod{m}$ (H.I.). Como $a \equiv b \pmod{m}$, por la prop. 4,
 > $$
 > a^{n+1} = a^{n} a \equiv b^{n} b = b^{n+1} \pmod{m}
 > $$
@@ -201,7 +207,7 @@ cssclasses:
 > (Es verdadero si $(m_{1},m_{2}) = 1$, por 5., pues en ese caso $[m_{1},m_{2}] = m_{1}m_{2}$.)
 > 5. **Verdadero.** Sup. $m_{1} \mid a-b$ y $m_{2} \mid a-b$. Ent. $a-b$ es múltiplo común de $m_{1}$ y $m_{2}$, y como todo múltiplo común es múltiplo del mínimo común múltiplo (ver [[Multiplo Comun]]), $[m_{1},m_{2}] \mid a-b$, i.e. $a \equiv b \pmod{[m_{1},m_{2}]}$.
 > 6. **Falso.** Contraejemplo: $a = 2$, $b = 4$, $d = 2$, $m = 2$. $2 \equiv 4 \pmod{2}$, pero $\frac{a}{d} = 1 \not\equiv 2 = \frac{b}{d} \pmod{2}$.
-> (Lo correcto es $\frac{a}{d} \equiv \frac{b}{d} \pmod{\frac{m}{(d,m)}}$, por la Proposición 1. con $c = d$.)
+> (Lo correcto es $\frac{a}{d} \equiv \frac{b}{d} \pmod{\frac{m}{(d,m)}}$, por el inciso 1 de la Proposición de cancelación, más abajo, con $c = d$.)
 > $$
 > \tag*{$\blacksquare$}
 > $$
@@ -269,25 +275,25 @@ cssclasses:
 > 1. En $\mathbb{Z}_{4}$: $\bar{2} \cdot \bar{2} = \bar{4} = \bar{0}$ con $\bar{2} \neq \bar{0}$, ent. $\mathbb{Z}_{4}$ **no** es dominio entero ($4$ no es primo, ver el Corolario más abajo).
 > 2. En $\mathbb{Z}_{5}$: $\bar{2} \cdot \bar{3} = \bar{6} = \bar{1}$, ent. $\bar{3}$ es el inverso multiplicativo de $\bar{2}$. Además, $\bar{3} + \bar{2} = \bar{5} = \bar{0}$, ent. $\overline{-2} = \bar{3}$.
 
-Recordemos $ac = bc, c\neq 0 \implies a=b$ por $\mathbb{Z}$ dominio entero. Aplicará esto para las congruencias?
+Recordemos $ac = bc, c\neq 0 \implies a=b$ por $\mathbb{Z}$ dominio entero. ¿Aplicará esto para las congruencias?
 $$
 ac \equiv bc \pmod{m} \implies a\equiv b \pmod{m}?
 $$
-vemos que para esto necesitaremos la condición: $c \not\equiv 0 \pmod{m}$.
+Con los ejemplos de abajo vemos que la condición $c \not\equiv 0 \pmod{m}$ **no basta**: hace falta $(c,m) = 1$, o si no, cambiar el módulo.
 
 > [!example]- Ejemplos cancelación de congruencias.
 >
 > 1. $100 \equiv 16 \pmod{21}$ ya que $100-16 = 84 = 21(4)$, esto es, $21 \mid 100 - 16$.
 > Observamos que podemos factorizar, $4(25) \equiv 4(4) \pmod{21}$, podemos cancelar este $4$? En este caso sí, pues $25 - 4 = 21 = 21(1)$, ent. $25 \equiv 4 \pmod{21}$.
 > 2. $33 \equiv 12 \pmod{21}$ ya que $33 - 12 = 21 = 21(1)$.
-> Y fact. $3(11) \equiv 3(4) \pmod{21}$, pero no es posible cancelar $3$, ya que
-> $21 \not\mid 11 - 4 = 7$, ergo, $11 \not\equiv 4 \pmod{21}$. Lo que si tenemos es $11 \equiv 4 \pmod{7}$.
+> Y factor. $3(11) \equiv 3(4) \pmod{21}$, pero no es posible cancelar $3$, ya que
+> $21 \not\mid 11 - 4 = 7$, ergo, $11 \not\equiv 4 \pmod{21}$. Lo que sí tenemos es $11 \equiv 4 \pmod{7}$.
 > 3. $35 \equiv 14 \pmod{21}$ es cierto, $7(5) \equiv 7(2) \pmod{21}$ pero $5 \not\equiv 2 \pmod{21}$ pues
-> $21 \not \mid 5- 2 = 3$. Se podria cancelar si cambiamos de módulo a tal residuo, $5 \equiv 2 \pmod{3}$
+> $21 \not \mid 5- 2 = 3$. Se podría cancelar si cambiamos el módulo: $5 \equiv 2 \pmod{3}$.
 >
-> Observamos con esto que podemos cancelar en ciertas ocaciones, y otras neceitamos cambiar el módulo. Observamos que estamos quitando del módulo el MCD del factor que queremos cancelar y el módulo, $(3, 21)$ y $(7,21)$.
+> Observamos con esto que podemos cancelar en ciertas ocasiones, y en otras necesitamos cambiar el módulo. Observamos que estamos dividiendo el módulo entre el MCD del factor que queremos cancelar y el módulo, $(3, 21)$ y $(7,21)$.
 >
-> 4. $60 \equiv 18 \pmod{21}$ es cierto, ent. $6(10) \equiv 6(3) \pmod{21}$, pero $10 \not\equiv 3 \pmod{21}$ ya que $21 \not\mid 10 - 3 = 7$. Pero si podemos $10 \equiv 3 \pmod{7}$
+> 4. $60 \equiv 18 \pmod{21}$ es cierto, ent. $6(10) \equiv 6(3) \pmod{21}$, pero $10 \not\equiv 3 \pmod{21}$ ya que $21 \not\mid 10 - 3 = 7$. Pero sí podemos: $10 \equiv 3 \pmod{7}$.
 
 
 > [!theorem] **Proposición.**
@@ -310,7 +316,7 @@ vemos que para esto necesitaremos la condición: $c \not\equiv 0 \pmod{m}$.
 > (a-b)\frac{c}{(c,m)} = \frac{m}{(c,m)}q \quad \text{ con } q \in \mathbb{Z}
 > $$
 > Tenemos entonces que $\frac{m}{(c,m)} \mid  (a-b) \frac{c}{(c,m)}$, pero como
-> $\left(\frac{m}{(c,m)}, \frac{c}{(c,m)}  \right) = 1$, por el lema de Euclides,
+> $\left(\frac{m}{(c,m)}, \frac{c}{(c,m)}  \right) = 1$, por el Lema de Euclides (ver [[Comun Divisor]]),
 > $\frac{m}{(c,m)} \mid  a-b$
 > $$
 > \therefore a \equiv b \pmod{\frac{m}{(c,m)}}
@@ -334,7 +340,7 @@ vemos que para esto necesitaremos la condición: $c \not\equiv 0 \pmod{m}$.
 > Sup. que $m$ no es primo
 > **PD**. $\mathbb{Z}_{m}$ no es un dominio entero.
 > Sabemos que $m$ es compuesto. 
-> Por una observación previa,
+> Por una observación previa (ver [[Primos y Teo. Fun. de la Aritmetica]]),
 > $$
 > m = ab \quad \text{ con } 1< a < m, 1< b < m
 > $$

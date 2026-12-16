@@ -1,6 +1,6 @@
 ---
-modified: 2026-11-13T23:34:20Z
-title: "Congruencia Inversa"
+modified: 2026-12-16T19:49:33Z
+title: "Inverso Multiplicativo Modular"
 publish: true
 type: zettel
 date: "2026-09-01"
@@ -11,6 +11,26 @@ tags:
 cssclasses:
  - romana
 ---
+> [!theorem] **Definición.** (Inverso Multiplicativo Modular)
+>
+> Sean $m \in  \mathbb{Z}^{+}, a \in \mathbb{Z}$. Decimos que $b \in \mathbb{Z}$ es un **inverso de $a$ módulo** $m$ si
+> $$
+> ab \equiv 1 \pmod{m}
+> $$
+> y lo denotamos $a_{m}^{-1}$, esto es un abuso de notación pero es válido.
+
+> [!example]- Ejemplo.
+>
+> $3,-2,8$ son inversos de $2$ mod. $5$, por abuso de notación, trabajando módulo $5$:
+> $$
+> \begin{align}
+>   2_{5}^{-1} &\equiv 3 \\[0.5em]
+>   2_{5}^{-1} &\equiv -2 \\[0.5em]
+>   2_{5}^{-1} &\equiv 8
+> \end{align}
+> $$
+
+
 > [!theorem] **Teorema.**
 >
 > Sean $m \in \mathbb{Z}^{+}, a \in \mathbb{Z}$. El número $a$ tiene un inverso módulo $m$, es decir, existe $x \in \mathbb{Z}$ tal que
@@ -91,28 +111,4 @@ cssclasses:
 > $$
 > 9(9) \equiv 1 \pmod{16}
 > $$
-> 
-
-> [!theorem] **Definición.** (Inverso Multiplicativo Modular)
 >
-> Sean $m \in  \mathbb{Z}^{+}, a \in \mathbb{Z}$, con $(a,m) = 1$. Decimos que $b \in \mathbb{Z}$ es un **inverso de $a$ módulo** $m$ si
-> $$
-> ab \equiv 1 \pmod{m}
-> $$
-> y lo denotamos $a_{m}^{-1}$, esto es un abuso de notación pero es válido.
-
-> [!example]- Ejemplo.
->
-> $3,-2,8$ son inversos de $2$ mod. $5$, por abuso de notación, trabajando mod. 5:
-> $$
-> \begin{align}
->   2_{5}^{-1} &\equiv 3 \\
->   2_{5}^{-1} &\equiv -2 \\
->   2_{5}^{-1} &\equiv 8
-> \end{align}
-> $$
-
-
-
-
-

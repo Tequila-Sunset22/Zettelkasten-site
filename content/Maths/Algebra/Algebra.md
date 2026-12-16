@@ -1,5 +1,5 @@
 ---
-modified: 2026-12-16T19:55:12Z
+modified: 2026-12-16T20:07:46Z
 title: "Algebra"
 publish: true
 type: moc
@@ -43,7 +43,7 @@ La estrucutura de la discusión es la siguiente:
 - [[Anillo Conmutativo]]
 
 
-### [[Divisibilidad]]
+## [[Divisibilidad]]
 - [[Divisibilidad Enteros]]
 - [[Algoritmo de la Division]]
 - [[Comun Divisor]]
@@ -54,7 +54,7 @@ La estrucutura de la discusión es la siguiente:
 
 ---
 
-### [[Congruencias]]
+## [[Congruencias]]
 - [[Funcion Phi de Euler]]
 - [[Inverso Multiplicativo Modular]]
 - [[Teorema de Wilson]]
@@ -63,7 +63,7 @@ La estrucutura de la discusión es la siguiente:
 
 ---
 
-### [[Complejos]]
+## [[Complejos]]
 - [[Argumento y Forma Polar de un Complejo]]
 - [[Producto y Cociente en Forma Polar]]
 - [[Formula de Moivre]]
@@ -72,7 +72,7 @@ La estrucutura de la discusión es la siguiente:
 
 ---
 
-### [[Polinomios]]
+## [[Polinomios]]
 
 
 ---

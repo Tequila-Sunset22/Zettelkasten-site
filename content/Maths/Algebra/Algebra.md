@@ -1,5 +1,5 @@
 ---
-modified: 2026-12-16T20:07:46Z
+modified: 2026-12-16T22:35:54Z
 title: "Algebra"
 publish: true
 type: moc
@@ -73,13 +73,12 @@ La estrucutura de la discusión es la siguiente:
 ---
 
 ## [[Polinomios]]
-
+- [[Divisibilidad de Polinomios]]
 
 ---
 
 [[Racionales]] $\mathbb{Q}$
 [[Reales]] $\mathbb{R}$
-[[Complejos]] $\mathbb{C}$
 
 ---
 

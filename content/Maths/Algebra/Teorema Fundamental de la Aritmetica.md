@@ -1,6 +1,6 @@
 ---
-modified: 2026-10-29T01:29:36Z
-title: "Números Primos"
+modified: 2026-12-18T16:44:28Z
+title: "Los primos y el Teo. Fund. de la Artimética"
 publish: true
 ---
 > [!theorem] **Definición.** (Primos)

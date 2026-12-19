@@ -1,5 +1,5 @@
 ---
-modified: 2026-12-16T19:59:55Z
+modified: 2026-12-18T16:44:03Z
 title: "Congruencias"
 publish: true
 type: zettel
@@ -340,7 +340,7 @@ Con los ejemplos de abajo vemos que la condición $c \not\equiv 0 \pmod{m}$ **no
 > Sup. que $m$ no es primo
 > **PD**. $\mathbb{Z}_{m}$ no es un dominio entero.
 > Sabemos que $m$ es compuesto. 
-> Por una observación previa (ver [[Primos y Teo. Fun. de la Aritmetica]]),
+> Por una observación previa (ver [[Teorema Fundamental de la Aritmetica]]),
 > $$
 > m = ab \quad \text{ con } 1< a < m, 1< b < m
 > $$

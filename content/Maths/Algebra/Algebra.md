@@ -1,5 +1,5 @@
 ---
-modified: 2026-12-16T22:35:54Z
+modified: 2026-12-18T16:44:03Z
 title: "Algebra"
 publish: true
 type: moc
@@ -50,7 +50,7 @@ La estrucutura de la discusión es la siguiente:
 - [[Algoritmo de Euclides]]
 - [[Multiplo Comun]]
 - [[Ecuaciones Diafontinas]]
-- [[Primos y Teo. Fun. de la Aritmetica]]
+- [[Teorema Fundamental de la Aritmetica]]
 
 ---
 
@@ -73,7 +73,23 @@ La estrucutura de la discusión es la siguiente:
 ---
 
 ## [[Polinomios]]
+- [[Definicion de Polinomio]]
+- [[Grado de un Polinomio]]
+- [[Operaciones entre Polinomios]]
+- [[Polinomios como Dominio Entero]]
+- [[Algoritmo de la Division de Polinomios]]
 - [[Divisibilidad de Polinomios]]
+- [[Raices de un Polinomio]]
+- [[Multiplicidad de una Raiz]]
+- [[Division Sintetica]]
+- [[Teorema Fundamental del Algebra]]
+- [[Polinomios Determinados por sus Valores]]
+- [[Criterio de Raices Racionales]]
+- [[Raices Complejas de Polinomios Reales]]
+- [[Comun Divisor de Polinomios]]
+- [[Algoritmo de Euclides para Polinomios]]
+- [[Polinomios Irreducibles]]
+- [[Factorizacion Unica de Polinomios]]
 
 ---
 

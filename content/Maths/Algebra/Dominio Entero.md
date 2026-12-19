@@ -1,5 +1,5 @@
 ---
-modified: 2026-11-13T23:34:20Z
+modified: 2026-12-19T00:44:10Z
 publish: true
 type: zettel
 date: 2026-08-19
@@ -10,7 +10,7 @@ tags:
 cssclasses:
   - romana
 ---
-# Más propiedades de $\mathbb{Z}$
+# Dominio Entero $\mathbb{Z}$
 
 > [!theorem] **Teorema.** (pseudotricotomía)
 >

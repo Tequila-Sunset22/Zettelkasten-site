@@ -1552,7 +1552,25 @@ document.addEventListener("nav", () => {
     return c.left > 12 * parseFloat(getComputedStyle(document.documentElement).fontSize) + 40
   }
 
+  // c) a note whose `# H1` has math keeps it in the body (sync-vault can't
+  // turn it into a plain `title:`), so the page showed the file name and then
+  // the H1. The H1 takes the place of the file-name title; the meta (§12b)
+  // still hangs from .article-title. data-plain keeps the plain name (spines).
+  function h1AsTitle(root) {
+    const title = (root.querySelector(".page-header") || root).querySelector(".article-title")
+    const art = root.querySelector("article")
+    const h1 = art?.querySelector(":scope > .markdown-preview-view > h1:first-child, :scope > h1:first-child")
+    // only a lone H1 (MOCs may use several as legs, §12a)
+    if (!title || !h1 || title.dataset.plain || h1.parentElement.querySelector(":scope > h1 ~ h1")) return
+    title.dataset.plain = title.textContent
+    h1.querySelectorAll("a[role=anchor]").forEach((a) => a.remove())
+    title.replaceChildren(...h1.childNodes)
+    if (h1.id) title.id = h1.id
+    h1.remove()
+  }
+
   async function decorate(root, slug, opts = {}) {
+    if (slug !== "index") h1AsTitle(root)
     const d = await data()
     if (d.mocs.has(slug)) {
       const art = root.querySelector("article")
@@ -1686,7 +1704,8 @@ document.addEventListener("nav", () => {
     col0.className = "zk-col"
     col0.dataset.i = "0"
     col0.style.setProperty("--i", 0)
-    col0.innerHTML = spine(document.querySelector(".article-title")?.textContent || "", 0)
+    const t0 = document.querySelector(".article-title")
+    col0.innerHTML = spine(t0?.dataset.plain || t0?.textContent || "", 0)
     const body = document.createElement("div")
     body.className = "zk-colbody"
     col0.appendChild(body)

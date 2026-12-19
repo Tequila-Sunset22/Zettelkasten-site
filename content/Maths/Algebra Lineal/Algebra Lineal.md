@@ -1,5 +1,5 @@
 ---
-modified: 2026-11-11T00:44:47Z
+modified: 2026-12-19T00:50:02Z
 title: "Algebra Lineal"
 publish: true
 type: moc
@@ -19,7 +19,6 @@ Basicos:
 ---
 ## [[Espacios Vectoriales]]
 Esta discusión desarrolla y define los siguientes conceptos:
-- [[Motivación Espacio Vectorial]]
 	- [[Espacio Vectorial de las n-eadas de un Campo]]
 	- [[Matrices de un Campo]]
 	- [[Espacio Vectorial de Polinomios con Coeficientes en un Campo]]

@@ -1609,6 +1609,12 @@ html.zk-panels:not(:has(body[data-slug="index"])) .zk-bar {
   }
 }
 
+// c) notes whose `# H1` has math: site.js §12c moves that H1 into the title;
+// hide the file-name title until then so it doesn't flash
+.center:has(article .markdown-preview-view:not(:has(> h1 ~ h1)) > h1:first-child) .page-header .article-title:not([data-plain]) {
+  visibility: hidden;
+}
+
 // b) meta: in the left margin (marginalia), or one line under the title
 .page-header.has-zk-meta {
   position: relative;
